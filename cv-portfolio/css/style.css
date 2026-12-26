@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { --bg: #f4f2eb; --card: #fff; --ink: #19354a; --accent: #176b65; margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.6 Arial, sans-serif; }
+body.dark { --bg: #162b37; --card: #223e4c; --ink: #f4f2eb; --accent: #87d9c5; }
+header, main, footer { width: min(980px, 92%); margin: auto; }
+nav, .hero { display: flex; align-items: center; gap: 1rem; }
+nav { flex-wrap: wrap; padding: 1.4rem 0; border-bottom: 1px solid #8ba5a6; }
+a { color: var(--accent); font-weight: bold; }
+.hero { padding: 3rem 0; gap: 2rem; }
+.hero img { width: min(220px, 40%); height: auto; }
+.eyebrow { text-transform: uppercase; color: var(--accent); letter-spacing: .12em; font-weight: bold; }
+h1 { font-size: clamp(2.3rem, 7vw, 4.5rem); line-height: 1; margin: .4rem 0; }
+h2 { border-bottom: 2px solid var(--accent); padding-bottom: .3rem; }
+main section { margin-bottom: 2.5rem; }
+article, form, .skills li { background: var(--card); padding: 1.1rem; border-radius: 12px; }
+.cards, .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; }
+.skills { list-style: none; padding: 0; }
+.skills span { display: block; color: var(--accent); }
+form { display: grid; gap: .6rem; }
+input, textarea, button { font: inherit; padding: .7rem; border-radius: 7px; border: 1px solid #839c9e; }
+button { background: #176b65; color: white; cursor: pointer; width: fit-content; }
+footer { padding: 1rem 0 2rem; }
+@media (max-width: 600px) { .hero { flex-direction: column; align-items: flex-start; } nav { gap: .7rem; } }

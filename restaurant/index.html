@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le Patio — Restaurant</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#accueil">Le Patio</a>
+    <button id="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu ☰</button>
+    <nav id="navigation" aria-label="Navigation principale">
+      <a href="../index.html">Projets</a><a href="#carte">La carte</a><a href="#apropos">À propos</a><a href="#reservation">Réserver</a>
+    </nav>
+  </header>
+  <main>
+    <section id="accueil" class="hero">
+      <p class="eyebrow">Cuisine méditerranéenne · Restaurant fictif</p>
+      <h1>Le Patio</h1><p>Une table chaleureuse, des saveurs de saison.</p>
+      <a class="button" href="#carte">Découvrir la carte</a>
+    </section>
+    <section id="carte"><h2>La carte</h2><div class="menu-grid">
+      <article><img src="c:\Users\GIS\OneDrive\Bureau\ESEN\l2 bi\s1\benyasmina-adem-tp-web\restaurant\images\WhatsApp Image 2026-12-26 at 4.29.247 AM.jpeg" alt="Assiette de salade méditerranéenne"><h3>Salade du Patio</h3><p>Légumes frais, olives et herbes.</p><strong>14 TND</strong></article>
+      <article><img src="c:\Users\GIS\OneDrive\Bureau\ESEN\l2 bi\s1\benyasmina-adem-tp-web\restaurant\images\WhatsApp Image 2026-12-26 at 4.29.275 AM.jpeg" alt="Assiette de pâtes à la tomate"><h3>Pâtes à la tomate</h3><p>Pâtes, sauce tomate et basilic.</p><strong>22 TND</strong></article>
+      <article><img src="c:\Users\GIS\OneDrive\Bureau\ESEN\l2 bi\s1\benyasmina-adem-tp-web\restaurant\images\WhatsApp Image 2026-12-26 at 4.29.28 AM.jpeg" alt="Assiette de couscous aux légumes"><h3>Couscous aux légumes</h3><p>Semoule et légumes de saison.</p><strong>26 TND</strong></article>
+    </div></section>
+    <section id="apropos"><h2>À propos</h2><p>Le Patio est un restaurant imaginaire créé pour ce travail pratique. Sa carte présente trois plats méditerranéens.</p></section>
+    <section id="reservation"><h2>Réservation</h2>
+      <form id="booking-form" novalidate>
+        <label for="nom">Nom</label><input id="nom" required>
+        <label for="date">Date</label><input id="date" type="date" required>
+        <label for="personnes">Nombre de personnes</label><input id="personnes" type="number" min="1" max="20" step="1" required>
+        <button type="submit">Valider la réservation</button><p id="resultat" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><strong>Le Patio</strong><p>La Manouba · Contact de démonstration</p><p>Horaires : 12 h – 22 h</p></footer>
+</body>
+</html>
+
